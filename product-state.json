@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "type": "ekily-product-state",
-  "generatedAt": "2027-01-01T00:41:14.706Z",
+  "generatedAt": "2027-01-01T08:24:49.895Z",
   "status": "ok",
   "desired": {
     "source": "press-release-intent",
@@ -578,8 +578,8 @@
       "status": "ok",
       "migrationRequired": false,
       "window": {
-        "since": 1798677678,
-        "until": 1798764078,
+        "since": 1798705493,
+        "until": 1798791893,
         "seconds": 86400
       },
       "totalEvents": 0,
@@ -594,7 +594,7 @@
   },
   "problems": [],
   "observed": {
-    "checkedAt": "2027-01-01T00:41:14.706Z",
+    "checkedAt": "2027-01-01T08:24:49.895Z",
     "pressSystem": {
       "repository": "EkilyHQ/Press",
       "source": "https://raw.githubusercontent.com/EkilyHQ/Press/release-artifacts/v3.4.139/system-release.json",
@@ -896,8 +896,8 @@
         "status": "ok",
         "migrationRequired": false,
         "window": {
-          "since": 1798677678,
-          "until": 1798764078,
+          "since": 1798705493,
+          "until": 1798791893,
           "seconds": 86400
         },
         "totalEvents": 0,
